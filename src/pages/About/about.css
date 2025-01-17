@@ -1,0 +1,74 @@
+.about-page {
+    margin-top: 9em;
+    height: 90vh;
+    padding: 1em 4.5em;
+}
+
+.sobre-nos p{
+    line-height: 1.5;
+    word-break: break-word;
+    margin-top: 5px;
+}
+
+.title-about {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.redes-about-page {
+    margin-top: 5em;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+}
+
+.redes-about {
+    display: flex;
+    justify-content: space-between;
+    width: 40%;
+}
+
+.redes-about a {
+    color: #222;
+    display: flex;
+    align-items: center;    
+}
+
+.redes-about a:hover {
+    font-size: 1.2rem;
+}
+
+.redes-about img {
+    margin-left: 5px;
+    border-radius: 30%;
+}
+
+@media screen and (max-width: 600px) {
+    .about-page {        
+        margin-top: 6em;
+        padding: 1em;
+    }
+
+    .redes-about-page {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .redes-about-page h2{        
+        font-size: 1.1em;
+        text-align: center;
+    }
+
+    .redes-about {
+        /* flex-direction: column; */        
+        margin-top: 1em;
+        justify-content: space-around;
+        width: 100%;
+    }
+
+    .redes-about a {
+        margin-top: 1em;
+    }
+    
+}

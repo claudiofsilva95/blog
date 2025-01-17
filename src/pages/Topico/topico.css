@@ -1,0 +1,45 @@
+.tema {
+    margin: 10em 2em 25em 2em;
+    padding: .5em;
+}
+
+
+.list-conteudos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 4 colunas com largura igual */
+    gap: 16px; /* Espaçamento entre os itens */
+}
+
+.grid-item {
+    background-color: #ddd;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+
+
+.grid-item, .grid-item a {
+    color: #333;
+    transition: .2s;    
+}
+
+.grid-item a:hover {
+    color: #222;    
+    font-size: 1.1em;
+}
+
+.grid-item p {
+    padding-top: 5px;
+}
+
+@media screen and (max-width: 600px) {
+    .tema {
+        height: 90vh;
+        margin-bottom: 1em;
+    }
+    .list-conteudos {
+        display: flex;
+        flex-direction: column;
+    }
+}

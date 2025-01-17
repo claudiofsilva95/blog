@@ -1,0 +1,44 @@
+.criar-post {
+    margin-top: 8em;
+    padding: 1em;
+}
+
+.preview-item p {
+    white-space: pre-wrap;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formulario h2 {
+    margin-top: 2em;
+}
+
+.option {
+    height: 2em;
+    margin-top: 1.4em;
+    width: 40em;
+}
+
+.formulario input, .formulario textarea{
+    margin-top: 1.4em;
+    width: 40em;
+}
+
+.formulario textarea {
+    height: 10em;
+    padding: .5em;
+}
+
+.formulario button {
+    margin-top: 5px;
+}
+
+.formulario input, .formulario button {
+    padding: 5px;    
+    width: 40em;    
+}

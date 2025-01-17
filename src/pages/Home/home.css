@@ -1,0 +1,39 @@
+.page-home {
+    margin: 10em 2em 20em 2em;
+    padding: .5em;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.grid-item {
+    background-color: #ddd;    
+    padding: 16px;
+    /* text-align: center; */
+    border: 1px solid #ccc;
+    height: 6em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.grid-item, .grid-item a {
+    color: #333;
+}
+
+.grid-item a:hover {
+    color: #222;    
+}
+
+@media screen and (max-width: 600px) {
+    .page-home {
+        margin-top: 7em;        
+    }
+    .grid {
+        display: flex;
+        flex-direction: column;
+    }
+}

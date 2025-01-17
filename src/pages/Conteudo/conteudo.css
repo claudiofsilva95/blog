@@ -1,0 +1,67 @@
+.main-conteudo {
+    display: flex;
+    margin-top: 9em;
+    margin-bottom: 5em;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 30em;
+}
+
+
+
+.loader {
+    margin-bottom: 30em;
+}
+
+.main-container {
+    width: 60%;
+    min-width: 35em;
+    min-height: 30em;
+    margin-left: 4.5em;
+    background-color: rgb(230, 230, 230);
+}
+
+.post p {
+    white-space: pre-wrap;
+}
+
+
+.main-container h1, .main-container h2 {
+    padding: 16px;
+}
+
+.main-container p {
+    text-align: justify;
+    padding: 16px;
+    line-height: 1.8;
+}
+
+.img-div {
+    width: 100%;
+    display: flex;    
+}
+
+.img {
+    max-width: 95%;
+    margin-left: 16px;
+    max-height: 20em;
+}
+
+@media screen and (max-width: 900px) {
+    .main-container {
+        width: 50%;
+        min-width: 0;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .main-conteudo {
+        flex-direction: column;
+        margin-top: 6em;
+    }
+    .main-container {
+        min-width: 0;
+        width: 100%;
+        margin-left: 0;
+    }
+}

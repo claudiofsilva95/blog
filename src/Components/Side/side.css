@@ -1,0 +1,52 @@
+.aside {
+    background-color: rgb(230, 230, 230);
+    width: 23%;    
+    margin-right: 2em;
+    height: 20em;    
+}
+
+.aside h1, .aside h2 {
+    font-size: 1.3em;
+    padding: 10px 10px 0;
+}
+
+.aside p {
+    text-align: justify;
+    padding: 16px;
+    line-height: 1.8;
+}
+
+.lista-recentes {
+    margin-top: 1em;
+}
+
+
+.lista-recentes li a{
+    color: #000bdb;
+    font-size: 1.3em;    
+    padding: 8px;
+    margin: 2px;
+    display: block;
+    background-color: #ccc;
+    transition: .3s;
+    white-space: nowrap;
+    overflow: hidden;  
+    text-overflow: ellipsis;
+}
+
+.lista-recentes li a:hover {
+    background-color: #ddd;
+    text-decoration: underline;
+}
+
+@media screen and (min-width: 1400px) {
+    .aside {        
+        width: 22em;        
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .aside {
+        display: none;
+    }
+}

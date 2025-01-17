@@ -1,0 +1,88 @@
+.navigation {
+    background-color: #333 ;
+    height: 3.5em;
+}
+.risk {
+    width: 90%;
+    margin: 0 4.5em;
+    border: none;
+    background-color: #ffffff2e;
+    height: 1px;
+    margin-bottom: 10px;
+}
+
+.menu {
+    display: none;
+}
+
+.list {    
+    display: flex;    
+    color: #ddd;
+    width: 70em;
+    margin: 0 4.5em;
+}
+
+.list li{
+    padding-right: 1em;
+    font-weight: bold;
+}
+
+.list li :hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 600px) {
+
+    .navigation {
+        position: fixed;        
+        right: 0;
+        top: 0;        
+        margin-top: 6em;
+        height: 0;        
+    }
+
+    .risk {
+        display: none;
+    }
+    .list {
+        width: 100vw;
+        height: 100vh;
+        flex-direction: column;
+        align-items: end;
+        padding: 0;
+        margin-right: 0;
+        margin-left: 0;
+        opacity: 1;                   
+        background-color: #222;
+        transition: opacity 0.5s ease, height 0.5s ease, padding 0.5s ease;
+        text-align: center;
+    }
+
+    .list li {
+        font-size: 1.5em;
+        padding-top: .2em;
+        padding-bottom: .2em;        
+        width: 100%;
+        margin: 1px;
+        background-color: #333;
+    }
+
+    .list li:active {
+        background-color: #222;        
+    }
+
+    .list li a:hover {
+        display: block;
+        text-decoration: none;
+    }
+      
+    .list.desativado {
+        opacity: 0;
+        height: 0;
+        padding: 0;
+        overflow: hidden;        
+      }
+
+
+}

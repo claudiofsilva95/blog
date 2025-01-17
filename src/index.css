@@ -1,0 +1,26 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+  background-color: #ccc;
+  overflow-x: hidden; /* Evita transbordamento horizontal */
+  overflow-y: auto;   /* Permite rolagem vertical, caso necessário */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.footer {
+  margin-top: auto; /* Coloca o footer no final */
+}

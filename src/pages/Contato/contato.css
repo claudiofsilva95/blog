@@ -1,0 +1,38 @@
+.contato {
+    margin-top: 10em;
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2em;
+}
+
+.form-contato h1 {
+    margin-bottom: .5em;
+}
+
+.form-contato {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    background-color: rgb(230, 230, 230);
+    padding: 2em;
+}
+
+.form-contato input {
+    font-size: 1.3em;
+    padding: .4em;    
+    margin-bottom: 1em;
+}
+
+.form-contato textarea {
+    margin-bottom: 2em;
+    font-size: 1.3em;
+    padding: .4em;    
+}
+
+.form-contato button {
+    width: 40%;
+    font-size: 1.3em;
+    padding: .5em;
+    margin-top: 1em;
+    
+}
