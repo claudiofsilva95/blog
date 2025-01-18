@@ -20,7 +20,7 @@ const Header = ({ ativo, isAtivo }) => {
                 <nav className='redes-nav'>
                     <div className='redes-header'>
                         <Link to='https://www.instagram.com/conversamundi/' target='_blank' > <img src={logoInsta} alt="logo do insta" /> </Link>
-                        <Link to='/' target='_blank' > <img src={logoFace} alt="logo do facebook" /> </Link>
+                        <Link to='https://www.facebook.com/profile.php?id=61571887633196' target='_blank' > <img src={logoFace} alt="logo do facebook" /> </Link>
                         <Link to='https://www.tiktok.com/@conversamundi' target='_blank' > <img src={logoTiktok} alt="logo do tiktok" /> </Link>
                         {/* <Link> <img src={logoYoutube} alt="" /> </Link> */}
                     </div>

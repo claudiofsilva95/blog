@@ -17,7 +17,7 @@ const Footer = () => {
                 <div className='redes'>
                     <p>nossas redes: </p>
                     <Link target='_blank' to='https://www.instagram.com/conversamundi/' > <img src={logoInsta} alt="logo do insta" /> </Link>
-                    <Link target='_blank' to='https://www.instagram.com/conversamundi/'> <img src={logoFace} alt="logo do facebook" /> </Link>
+                    <Link target='_blank' to='https://www.facebook.com/profile.php?id=61571887633196'> <img src={logoFace} alt="logo do facebook" /> </Link>
                     <Link target='_blank' to='https://www.tiktok.com/@conversamundi'> <img src={logoTiktok} alt="logo do tiktok" /> </Link>                    
                     {/* <Link> <img src={logoYoutube} alt="" /> </Link> */}
                 </div>

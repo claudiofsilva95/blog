@@ -23,9 +23,9 @@ const About = () => {
             <div className='redes-about-page'>
                 <h2> Nos Sigam em nossas redes sociais:</h2>
                 <div className='redes-about'>
-                    <Link> <p> Instagram: </p>  <img src={logoInsta} alt="logo do instagram" /> </Link>
-                    <Link> <p> Facebook: </p>  <img src={logoFace} alt="logo do facebook" /> </Link>
-                    <Link> <p> TikTok: </p>  <img src={logoTiktok} alt="logo do tiktok" /> </Link>
+                    <Link target='_blank' to='https://www.instagram.com/conversamundi/' > <p> Instagram: </p>  <img src={logoInsta} alt="logo do instagram" /> </Link>
+                    <Link target='_blank' to='https://www.facebook.com/profile.php?id=61571887633196' > <p> Facebook: </p>  <img src={logoFace} alt="logo do facebook" /> </Link>
+                    <Link target='_blank' to='https://www.tiktok.com/@conversamundi'> <p> TikTok: </p>  <img src={logoTiktok} alt="logo do tiktok" /> </Link>
                 </div>
             </div>
 
