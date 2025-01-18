@@ -36,3 +36,9 @@
     margin-top: 1em;
     
 }
+
+@media screen and (max-width: 600px) {
+    .form-contato {            
+        width: 100%;
+    }
+}

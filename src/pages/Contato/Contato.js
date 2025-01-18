@@ -75,7 +75,7 @@ const Contato = () => {
                 {/* reCAPTCHA */}                
                 <div
                     className="g-recaptcha"
-                    data-sitekey="6LeSRa0qAAAAAHiKtuFzA9cJu5R-8D3_MZ1D0U5F"
+                    data-sitekey="6LcGr7sqAAAAALMdvwZlt5x38SQkqH3TpFd-9sn1"
                 ></div>
 
                 <button type="submit">Enviar mensagem</button>
