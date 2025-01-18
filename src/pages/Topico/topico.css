@@ -15,13 +15,14 @@
     padding: 16px;
     text-align: center;
     border: 1px solid #ccc;
+    font-size: .9em;
 }
 
 
 
 .grid-item, .grid-item a {
     color: #333;
-    transition: .2s;    
+    transition: .2s;
 }
 
 .grid-item a:hover {
