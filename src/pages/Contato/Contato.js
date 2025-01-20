@@ -80,8 +80,7 @@ const Contato = () => {
 
                 <button type="submit">Enviar mensagem</button>
             </form>
-
-            <Side />
+                        
         </main>
     );
 };

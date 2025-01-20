@@ -3,7 +3,7 @@ import Side from '../../Components/Side/Side';
 import { db } from '../../services/fireStoreConnection';
 import { useState, useEffect } from 'react';
 import { doc, getDoc } from 'firebase/firestore';
-import { useParams } from 'react-router-dom';
+import { Link, useParams } from 'react-router-dom';
 
 const Conteudo = () => {
 
@@ -42,38 +42,59 @@ const Conteudo = () => {
     }
 
     // Se houver erro
-    if (error) {
-        return <p>{error}</p>
-    }
+    // if (error) {
+    //     return <p>{error}</p>
+    // }
 
     // Se o post não for encontrado
-    if (!post) {
-        return <p>Post não encontrado.</p>
-    }
+    // if (!post) {
+    //     return <p>Post não encontrado.</p>
+    // }
 
     return (
         <main className='main-conteudo'>
             <div className="main-container">
                 <div className="post">
-                    <h1>{post.title}</h1>
-                    {post.content.map((item, index) => {
-                        switch (item.type) {
-                            case "subtitle":
-                                return <h2 key={index}>{item.value}</h2>
-                            case "paragraph":
-                                return <p key={index} dangerouslySetInnerHTML={{ __html: item.value }} />
-                            case "image":
-                                return (
-                                    <div className='img-div' key={index}>
-                                        <img className='img' src={item.value} alt={`Post ${index}`} />
-                                    </div>
-                                );
-                            default:
-                                return null;
-                        }
-                    })}
+
+                    {error || !post ? (
+                        <>
+                            <p>
+                                O Post não foi encontrado ou ocorreu um erro ao carregar o conteúdo.
+                            </p>
+                            <Link className='link-voltar' to={`/categoria/${topico}`}>Clique aqui para voltar para o tópico</Link>
+                        </>
+
+                    ) : (
+                        <>
+
+                            <h1>{post.title}</h1>
+                            {post.content.map((item, index) => {
+                                switch (item.type) {
+                                    case "subtitle":
+                                        return <h2 key={index}>{item.value}</h2>
+                                    case "paragraph":
+                                        return <p key={index} dangerouslySetInnerHTML={{ __html: item.value }} />
+                                    case "image":
+                                        return (
+                                            <div className='img-div' key={index}>
+                                                <img className='img' src={item.value} alt={`Post ${index}`} />
+                                            </div>
+                                        );
+                                    default:
+                                        return null;
+                                }
+                            })
+                            }
+
+                        </>
+                    )}
+
+
+
+
                 </div>
             </div>
+
 
 
             <Side />

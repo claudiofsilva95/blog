@@ -13,7 +13,7 @@
 .redes {
     display: flex;
     margin-bottom: 1em;
-    width: 20%;    
+    width: 20%;
     justify-content: space-around;
     align-items: center;
 }
@@ -37,7 +37,7 @@
 }
 
 .contato-list {
-    width: 20%;
+    width: 30%;
     display: flex;
     justify-content: space-around;
 }
@@ -64,9 +64,11 @@
     .footer {
         width: 100%;
         margin: 0;
+        padding-left: 0;
+        padding-right: 0;
     }
     .redes-container .rede-esquerdo {
-        display: none;        
+        display: none;
     }
 
     .redes-container {        
@@ -78,22 +80,21 @@
 
     .redes {
         flex: 1;
-        justify-content: space-around;
-        padding-left: 3em;
+        justify-content: space-around;        
     }
 
     .footer-container {
         flex-direction: column;
-        align-items: center;
+        align-items: center;        
     }
 
     .copy {
         order: 2;
       }
       
-      .contato-list {
-        width: 100%;
+      .contato-list {        
         margin-bottom: 2em;
         order: 1;
+        width: 70%;
       }
 }

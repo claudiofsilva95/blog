@@ -9,6 +9,7 @@ import About from "../pages/About/About";
 import SignUp from "../pages/SignUp/SignUp";
 import SignIn from "../pages/SignIn/SignIn";
 import Private from "./private";
+import Politica from "../pages/Politica/Politica";
 
 
 const RoutesApp = () => {
@@ -30,6 +31,8 @@ const RoutesApp = () => {
             <Route path="/oyhM0xi9sTS/oyhM0xi9edaljdsajsTSRngJ-o4V" element={<SignUp />} />
 
             <Route path="/contato" element={<Contato />} />
+
+            <Route path="/politica-de-privacidade" element={<Politica />} />
 
             <Route path="/sobre" element={<About />} />
 

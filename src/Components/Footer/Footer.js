@@ -32,7 +32,7 @@ const Footer = () => {
                 <ul className='contato-list'>
                     <li> <Link to='/contato' > Contato </Link> </li>
                     <li> <Link to='/sobre'> Sobre </Link> </li>
-                    {/* <li> <Link > Outro exemplo </Link>  </li> */}
+                    <li> <Link to='/politica-de-privacidade' > Politica de Privacidade </Link>  </li>
                 </ul>
 
             </div>
