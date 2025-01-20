@@ -1,6 +1,6 @@
 .about-page {
     margin-top: 9em;
-    height: 90vh;
+    min-height: 90vh;
     padding: 1em 4.5em;
 }
 
@@ -69,6 +69,10 @@
 
     .redes-about a {
         margin-top: 1em;
+    }
+
+    .redes-about-page {
+        display: none;
     }
     
 }
