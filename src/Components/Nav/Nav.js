@@ -18,7 +18,7 @@ const Nav = ({ ativo, setAtivo }) => {
                     options.map((option) => {
                         return (
                             <li key={option}>
-                                <Link onClick={teste} to={`/categoria/${option}`}> {option} </Link>
+                                <Link onClick={teste} to={`/${option}/`}> {option} </Link>
                             </li>
                         )
                     })

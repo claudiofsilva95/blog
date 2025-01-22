@@ -20,11 +20,11 @@ const RoutesApp = () => {
 
             <Route path="/" element={<Home />} />
 
-            <Route path="/categoria/" element={<Topico />} />
+            {/* <Route path="/categoria/" element={<Topico />} /> */}
 
-            <Route path={`/categoria/:topico`} element={<Topico />} />
+            <Route path={`/:topico`} element={<Topico />} />
 
-            <Route path="/categoria/:topico/:conteudo" element={<Conteudo />} />
+            <Route path="/:topico/:conteudo" element={<Conteudo />} />
 
             <Route path="/c03aCg79MAd/c03aCg7d6Ccxnyb9dZtWHy9MAdmr" element={<SignIn />} />
 

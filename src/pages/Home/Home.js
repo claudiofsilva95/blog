@@ -13,7 +13,7 @@ const Home = () => {
                     options.map((option) => {
                         return (
                             <li key={option[0]} className='grid-item'>
-                                <Link to={`/categoria/${option}`}>
+                                <Link to={`/${option}/`}>
                                     <h2>{option}</h2>
                                 </Link>
                             </li>
