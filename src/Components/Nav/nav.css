@@ -23,7 +23,7 @@
 }
 
 .list li{
-    padding-right: 1em;
+    padding-right: 1.2em;
     font-weight: bold;
 }
 
@@ -43,6 +43,10 @@
     }
 
     .risk {
+        display: none;
+    }
+
+    .lista-escondida {
         display: none;
     }
     .list {
@@ -83,6 +87,28 @@
         padding: 0;
         overflow: hidden;        
       }
+}
 
+.lista-escondida {
+    background-color: #333;
+    width: 20em;
+    margin-left: 55em;
+    padding-top: 1.5em;
+    border-radius: 0 0 15px 15px;
+}
 
+.lista-escondida li {
+    font-size: 1.2em;
+    margin: 1px;
+    padding: .5em;
+}
+
+.lista-escondida li:hover {
+    cursor: pointer;
+    text-decoration: underline #fff;
+    background-color: #222;
+}
+
+.lista-escondida-desativada {
+    display: none;
 }

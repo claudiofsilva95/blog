@@ -1,7 +1,7 @@
 import './topico.css';
 import { Link, useParams } from 'react-router-dom';
 import { useState, useEffect } from 'react';
-import { collection, getDocs } from 'firebase/firestore';
+import { collection, getDocs, query, orderBy } from 'firebase/firestore';
 import { db } from '../../services/fireStoreConnection';
 
 // Função para gerar slugs com substituição de caracteres especiais
@@ -20,13 +20,18 @@ const Topico = () => {
 
     useEffect(() => {
         const buscaPost = async () => {
-            const postsCollection = collection(db, topico);
-            const postsSnapshot = await getDocs(postsCollection);
-            const postsList = postsSnapshot.docs.map(doc => ({
-                id: doc.id,
-                ...doc.data()
-            }));
-            setPosts(postsList);
+            try {
+                const postsCollection = collection(db, topico);
+                const postsQuery = query(postsCollection, orderBy('createdAt', 'desc')); // Ordena pela data de criação em ordem decrescente
+                const postsSnapshot = await getDocs(postsQuery);
+                const postsList = postsSnapshot.docs.map(doc => ({
+                    id: doc.id,
+                    ...doc.data()
+                }));
+                setPosts(postsList);
+            } catch (error) {
+                console.error('Erro ao buscar posts:', error);
+            }
         };
 
         buscaPost();
