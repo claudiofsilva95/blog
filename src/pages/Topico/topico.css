@@ -35,9 +35,10 @@
 }
 
 @media screen and (max-width: 600px) {
+
     .tema {
         height: 90vh;
-        margin-bottom: 1em;
+        margin: 7em 0 1em;        
     }
     .list-conteudos {
         display: flex;

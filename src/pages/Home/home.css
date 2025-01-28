@@ -10,7 +10,7 @@
 }
 
 .grid-item {
-    background-color: #ddd;    
+    background-color: #ddd;
     padding: 16px;
     /* text-align: center; */
     border: 1px solid #ccc;
@@ -20,18 +20,21 @@
     justify-content: center;
 }
 
-.grid-item, .grid-item a {
+.grid-item,
+.grid-item a {
     color: #333;
 }
 
 .grid-item a:hover {
-    color: #222;    
+    color: #222;
 }
 
 @media screen and (max-width: 600px) {
     .page-home {
-        margin-top: 7em;        
+        margin-top: 7em;
+        margin: 0;
     }
+
     .grid {
         display: flex;
         flex-direction: column;

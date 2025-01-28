@@ -2,24 +2,32 @@ import './side.css';
 import { db } from '../../services/fireStoreConnection';
 import { useState, useEffect } from 'react';
 import { collection, getDocs, query, orderBy, limit } from 'firebase/firestore';
-import { useParams } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
+
+// Função para gerar slugs com substituição de caracteres especiais
+const generateSlug = (title) => {
+    return title
+        .normalize('NFD') // Divide caracteres compostos
+        .replace(/[\u0300-\u036f]/g, '') // Remove marcas de acentuação
+        .toLowerCase() // Converte para letras minúsculas
+        .replace(/\s+/g, '-') // Substitui espaços por hífens
+        .replace(/[^\w-]+/g, ''); // Remove caracteres não alfanuméricos exceto hífens
+};
 
 const Side = () => {
     const [recentPosts, setRecentPosts] = useState([]);
     const { topico } = useParams();
 
-    const [ ultimoTopico, setUltimoTopico ] = useState('Física');
+    const [ultimoTopico, setUltimoTopico] = useState('Física');
 
     useEffect(() => {
-        
-        if(!topico) {
+        if (!topico) {
             setUltimoTopico('Física');
         } else {
-            setUltimoTopico(topico);    
+            setUltimoTopico(topico);
         }
 
-        const fetchRecentPosts = async () => {                        
-
+        const fetchRecentPosts = async () => {
             try {
                 // Referência à coleção de posts
                 const postsRef = collection(db, ultimoTopico);
@@ -40,8 +48,8 @@ const Side = () => {
             } catch (error) {
                 console.error("Erro ao obter as publicações:", error);
             }
-        };        
-        
+        };
+
         fetchRecentPosts();
     }, [topico, ultimoTopico]);
 
@@ -51,13 +59,12 @@ const Side = () => {
             <ul className='lista-recentes'>
                 {recentPosts.length > 0 ? (
                     recentPosts.map((post) => {
-                        const option = post.content?.find(item => item.type === 'option')?.value || 'Sem tema';
+                        const slug = generateSlug(post.title);
                         return (
-
                             <li key={post.id}>
-                                <a href={`/categoria/${option}/${post.id}`}>{post.title}</a>
+                                <Link to={`/${ultimoTopico}/${slug}/`}>{post.title}</Link>
                             </li>
-                        )
+                        );
                     })
                 ) : (
                     <li>Sem publicações recentes</li>
@@ -65,6 +72,6 @@ const Side = () => {
             </ul>
         </aside>
     );
-}
+};
 
 export default Side;

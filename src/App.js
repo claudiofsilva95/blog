@@ -6,7 +6,7 @@ import Cabecalho from "./Components/Cabecalho/Cabecalho";
 import ScrollToTop from "./Components/ScrollToTop/ScrollToTop";
 import AuthProvider from "./contexts/auth";
 
-function App() {
+const App = () => {
 
   return (
 

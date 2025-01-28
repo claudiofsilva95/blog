@@ -99,6 +99,7 @@ const Post = () => {
         alert("Post adicionado com sucesso!");
         setTitleInput("");
         setSelectedOption('');
+        setDescInput('');
         setContent([]);
     };
 

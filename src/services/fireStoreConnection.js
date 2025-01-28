@@ -1,19 +1,17 @@
-
 import { initializeApp } from "firebase/app";
 import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 import { getAuth } from "firebase/auth";
 // import { getAnalytics } from "firebase/analytics";
 
-
 const firebaseConfig = {
-  apiKey: "AIzaSyBuNsUOUJuV4KmzjF-7G2AJOVSSt-hLSf8",
-  authDomain: "blog-conversa-mundi.firebaseapp.com",
-  projectId: "blog-conversa-mundi",
-  storageBucket: "blog-conversa-mundi.firebasestorage.app",
-  messagingSenderId: "409056260285",
-  appId: "1:409056260285:web:f03636fc19665ae17cc7d4",
-  measurementId: "G-FX2CT6HEVN"
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
+  authDomain: process.env.REACT_APP_FIREBASE_AUTH_DOMAIN,
+  projectId: process.env.REACT_APP_FIREBASE_PROJECT_ID,
+  storageBucket: process.env.REACT_APP_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: process.env.REACT_APP_FIREBASE_MESSAGING_SENDER_ID,
+  appId: process.env.REACT_APP_FIREBASE_APP_ID,
+  measurementId: process.env.REACT_APP_FIREBASE_MEASUREMENT_ID
 };
 
 // Initialize Firebase

@@ -97,6 +97,10 @@
     border-radius: 0 0 15px 15px;
 }
 
+.lista-escondida a {
+    display: block;
+}
+
 .lista-escondida li {
     font-size: 1.2em;
     margin: 1px;

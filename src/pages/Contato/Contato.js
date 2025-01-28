@@ -1,5 +1,4 @@
 import './contato.css';
-import Side from '../../Components/Side/Side';
 import emailjs from 'emailjs-com';
 import { useEffect } from 'react';
 
